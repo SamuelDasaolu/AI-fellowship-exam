@@ -1,2 +1,2 @@
 # AI-fellowship-exam
-Solution to the Exam for Introduction to Python Module
+Solution to the Exam 2
